@@ -1,5 +1,7 @@
 # Automated Solver for Heyawake Logic Puzzles via MILP
 
+[![Gurobi MILP Solver](https://github.com/nguyenhailoc11-source/heyawake-milp-solver/actions/workflows/ci.yml/badge.svg)](https://github.com/nguyenhailoc11-source/heyawake-milp-solver/actions/workflows/ci.yml)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nguyenhailoc11-source/heyawake-milp-solver/blob/main/notebooks/Heyawake_MILP_Solver_Demo.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![Gurobi](https://img.shields.io/badge/Solver-Gurobi%20(%60gurobipy%60)-EE3524)
 ![Optimization](https://img.shields.io/badge/Domain-Mixed--Integer%20Programming%20%26%20Network%20Flow-0F172A)

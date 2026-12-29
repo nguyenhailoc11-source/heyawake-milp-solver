@@ -1,0 +1,45 @@
+name: Gurobi MILP Solver Execution & Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  solve-and-execute:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Gurobi & visualization dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt matplotlib nbconvert ipykernel
+
+      - name: Solve Heyawake MILP test cases & execute notebook in-place
+        run: |
+          mkdir -p results
+          python examples/run_puzzles.py --case all | tee results/gurobi_solver_output.txt
+          jupyter nbconvert --to notebook --execute --inplace notebooks/*.ipynb
+
+      - name: Commit executed Gurobi outputs back to main
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "Nguyen Hai Loc"
+          git config user.email "nguyenhailoc11@gmail.com"
+          git add notebooks/*.ipynb results/gurobi_solver_output.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "docs(outputs): record live Gurobi MILP optimization logs and executed notebook"
+            git push
+          fi
