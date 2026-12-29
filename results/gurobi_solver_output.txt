@@ -1,0 +1,91 @@
+============================================================
+Solving: Test Case 1 (6x6 Grid, 12 Rooms)
+============================================================
+Restricted license - for non-production use only - expires 2028-11-29
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 26.04.1 LTS")
+
+CPU model: AMD EPYC 9V45 96-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 2 physical cores, 4 logical processors, using up to 4 threads
+
+Optimize a model with 394 rows, 192 columns and 966 nonzeros (Min)
+Model fingerprint: 0xd740ef27
+Model has 0 linear objective coefficients
+Model has 36 quadratic constraints
+Variable types: 120 continuous, 72 integer (72 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+01]
+  QMatrix range    [1e+00, 1e+00]
+  QLMatrix range   [1e+00, 4e+01]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 4e+01]
+  QRHS range       [1e+00, 1e+00]
+
+Presolve removed 373 rows and 149 columns
+Presolve time: 0.00s
+Presolved: 21 rows, 43 columns, 105 nonzeros
+Variable types: 24 continuous, 19 integer (19 binary)
+Found heuristic solution: objective 0.0000000
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 4 (of 4 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+Optimal Solution (■ = Black, □<room_id> = White):
+□0  ■   □3  □3  □3  □3 
+□1  □4  □4  □4  ■   □5 
+□1  □4  ■   □4  □9  ■  
+■   □6  □7  ■   □9  □10
+□1  ■   □7  □7  □11 □11
+□2  □8  □8  □8  ■   □11
+
+============================================================
+Solving: Test Case 2 (6x6 Grid, 13 Rooms)
+============================================================
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 26.04.1 LTS")
+
+CPU model: AMD EPYC 9V45 96-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 2 physical cores, 4 logical processors, using up to 4 threads
+
+Optimize a model with 401 rows, 192 columns and 986 nonzeros (Min)
+Model fingerprint: 0x6191ca4a
+Model has 0 linear objective coefficients
+Model has 36 quadratic constraints
+Variable types: 120 continuous, 72 integer (72 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+01]
+  QMatrix range    [1e+00, 1e+00]
+  QLMatrix range   [1e+00, 4e+01]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 4e+01]
+  QRHS range       [1e+00, 1e+00]
+
+Presolve removed 241 rows and 107 columns
+Presolve time: 0.00s
+Presolved: 160 rows, 85 columns, 831 nonzeros
+Variable types: 51 continuous, 34 integer (34 binary)
+Found heuristic solution: objective 0.0000000
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 4 (of 4 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+
+Optimal Solution (■ = Black, □<room_id> = White):
+■   □1  □1  ■   □2  □2 
+□0  ■   □4  □4  □4  □5 
+□11 □11 ■   □4  □4  ■  
+■   □12 □4  ■   □4  □6 
+□12 □12 □8  □8  ■   □6 
+■   □12 ■   □9  □9  □6 
+
